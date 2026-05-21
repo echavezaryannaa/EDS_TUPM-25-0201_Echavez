@@ -1,0 +1,297 @@
+Country,City,AQI Value,AQI Category,CO AQI Value,CO AQI Category,Ozone AQI Value,Ozone AQI Category,NO2 AQI Value,NO2 AQI Category,PM2.5 AQI Value,PM2.5 AQI Category,Climate_Group,Trapping_Index,Severity
+India,Radaur,158,Unhealthy,3,Good,139,Unhealthy for Sensitive Groups,1,Good,158,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Darbhanga,247,Very Unhealthy,3,Good,162,Unhealthy,1,Good,247,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Tekkali,155,Unhealthy,3,Good,82,Moderate,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Viet Nam,Thai Nguyen,150,Unhealthy,3,Good,150,Unhealthy,1,Good,105,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+India,Jahanabad,168,Unhealthy,4,Good,168,Unhealthy,1,Good,156,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Viet Nam,Tuyen Quang,167,Unhealthy,4,Good,167,Unhealthy,1,Good,107,Unhealthy for Sensitive Groups,Tropical,4.0,Positive Trapping Occurrence
+China,Chaoyang,151,Unhealthy,3,Good,119,Unhealthy for Sensitive Groups,1,Good,151,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Sahibganj,208,Very Unhealthy,3,Good,152,Unhealthy,1,Good,208,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Dewa,173,Unhealthy,3,Good,159,Unhealthy,1,Good,173,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Eminabad,153,Unhealthy,3,Good,153,Unhealthy,1,Good,152,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Narowal,164,Unhealthy,3,Good,164,Unhealthy,1,Good,138,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Lakhimpur,190,Unhealthy,4,Good,190,Unhealthy,1,Good,164,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Indonesia,Lamongan,167,Unhealthy,3,Good,123,Unhealthy for Sensitive Groups,1,Good,167,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Kalanaur,157,Unhealthy,3,Good,157,Unhealthy,1,Good,126,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+India,Forbesganj,217,Very Unhealthy,3,Good,103,Unhealthy for Sensitive Groups,1,Good,217,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Raghunathpur,151,Unhealthy,4,Good,146,Unhealthy for Sensitive Groups,1,Good,151,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Donghai,159,Unhealthy,3,Good,159,Unhealthy,1,Good,79,Moderate,Temperate,3.0,Positive Trapping Occurrence
+India,Dasuya,150,Unhealthy,3,Good,146,Unhealthy for Sensitive Groups,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Mirganj,168,Unhealthy,4,Good,168,Unhealthy,1,Good,165,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Nasriganj,154,Unhealthy,4,Good,142,Unhealthy for Sensitive Groups,1,Good,154,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Nawabganj,162,Unhealthy,3,Good,151,Unhealthy,1,Good,162,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Dalkola,154,Unhealthy,3,Good,88,Moderate,1,Good,154,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Duobao,137,Unhealthy for Sensitive Groups,3,Good,137,Unhealthy for Sensitive Groups,1,Good,96,Moderate,Temperate,3.0,Baseline
+India,Anandnagar,279,Very Unhealthy,3,Good,166,Unhealthy,1,Good,279,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Atraulia,188,Unhealthy,4,Good,188,Unhealthy,1,Good,182,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Balrampur,168,Unhealthy,4,Good,167,Unhealthy,1,Good,168,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bansgaon,179,Unhealthy,5,Good,177,Unhealthy,1,Good,179,Unhealthy,Tropical,5.0,Positive Trapping Occurrence
+India,Barh,167,Unhealthy,4,Good,139,Unhealthy for Sensitive Groups,1,Good,167,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Tachi,170,Unhealthy,3,Good,170,Unhealthy,1,Good,120,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+China,Xiongyue,115,Unhealthy for Sensitive Groups,3,Good,115,Unhealthy for Sensitive Groups,1,Good,99,Moderate,Temperate,3.0,Baseline
+India,Suar,126,Unhealthy for Sensitive Groups,3,Good,85,Moderate,1,Good,126,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Sahaspur,182,Unhealthy,3,Good,182,Unhealthy,1,Good,151,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Richha,177,Unhealthy,4,Good,177,Unhealthy,1,Good,156,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Kaili,98,Moderate,3,Good,98,Moderate,1,Good,87,Moderate,Temperate,3.0,Baseline
+China,Sanmenxia,167,Unhealthy,3,Good,167,Unhealthy,1,Good,119,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Siwan,153,Unhealthy,4,Good,153,Unhealthy,1,Good,152,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Gola Gokarannath,138,Unhealthy for Sensitive Groups,3,Good,92,Moderate,1,Good,138,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+Pakistan,Gujrat,161,Unhealthy,3,Good,160,Unhealthy,1,Good,161,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Viet Nam,Hanoi,181,Unhealthy,4,Good,181,Unhealthy,1,Good,145,Unhealthy for Sensitive Groups,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Haveli,166,Unhealthy,3,Good,166,Unhealthy,1,Good,153,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Kadaura,171,Unhealthy,4,Good,171,Unhealthy,1,Good,170,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Bangladesh,Nageshwari,86,Moderate,3,Good,76,Moderate,1,Good,86,Moderate,Tropical,3.0,Baseline
+India,Tulsipur,172,Unhealthy,3,Good,154,Unhealthy,1,Good,172,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Utraula,188,Unhealthy,3,Good,165,Unhealthy,1,Good,188,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Machhlishahr,171,Unhealthy,4,Good,155,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Mehndawal,147,Unhealthy for Sensitive Groups,3,Good,147,Unhealthy for Sensitive Groups,1,Good,130,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+China,Luorong,141,Unhealthy for Sensitive Groups,3,Good,141,Unhealthy for Sensitive Groups,1,Good,96,Moderate,Temperate,3.0,Baseline
+Pakistan,Kahna Nau,160,Unhealthy,3,Good,131,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Shikohabad,169,Unhealthy,4,Good,167,Unhealthy,1,Good,169,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Sodhra,162,Unhealthy,3,Good,160,Unhealthy,1,Good,162,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Khurianwala,171,Unhealthy,3,Good,171,Unhealthy,1,Good,163,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Dera Ghazi Khan,174,Unhealthy,3,Good,150,Unhealthy,1,Good,174,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+China,Wangkui,110,Unhealthy for Sensitive Groups,3,Good,110,Unhealthy for Sensitive Groups,1,Good,96,Moderate,Temperate,3.0,Baseline
+Pakistan,Sahiwal,163,Unhealthy,3,Good,163,Unhealthy,1,Good,156,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Razam,154,Unhealthy,3,Good,92,Moderate,1,Good,154,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Aska,155,Unhealthy,3,Good,85,Moderate,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Arifwala,164,Unhealthy,3,Good,164,Unhealthy,1,Good,154,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Pathardih,134,Unhealthy for Sensitive Groups,3,Good,82,Moderate,1,Good,134,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Phaphund,171,Unhealthy,4,Good,169,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bhiwani,172,Unhealthy,3,Good,164,Unhealthy,1,Good,172,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Nangal,152,Unhealthy,3,Good,143,Unhealthy for Sensitive Groups,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Kanth,175,Unhealthy,4,Good,175,Unhealthy,1,Good,157,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Mawana,157,Unhealthy,3,Good,119,Unhealthy for Sensitive Groups,1,Good,157,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Dhampur,168,Unhealthy,3,Good,168,Unhealthy,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Sarauli,170,Unhealthy,4,Good,168,Unhealthy,1,Good,170,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Bannu,176,Unhealthy,3,Good,114,Unhealthy for Sensitive Groups,1,Good,176,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Qadirpur Ran,161,Unhealthy,3,Good,152,Unhealthy,1,Good,161,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Baberu,173,Unhealthy,4,Good,173,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Shikarpur,163,Unhealthy,3,Good,152,Unhealthy,1,Good,163,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Sialkot,162,Unhealthy,3,Good,149,Unhealthy for Sensitive Groups,1,Good,162,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Fatehgarh Churian,248,Very Unhealthy,3,Good,169,Unhealthy,1,Good,248,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Fazalpur,199,Unhealthy,3,Good,173,Unhealthy,1,Good,199,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Muzaffarpur,159,Unhealthy,4,Good,128,Unhealthy for Sensitive Groups,1,Good,159,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Fatwa,176,Unhealthy,4,Good,155,Unhealthy,1,Good,176,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bettiah,265,Very Unhealthy,4,Good,166,Unhealthy,1,Good,265,Very Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Attock,156,Unhealthy,3,Good,156,Unhealthy,1,Good,156,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Begowal,151,Unhealthy,3,Good,145,Unhealthy for Sensitive Groups,1,Good,151,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Kabirwala,159,Unhealthy,3,Good,156,Unhealthy,1,Good,159,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Hisar,174,Unhealthy,3,Good,174,Unhealthy,1,Good,167,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Nabha,170,Unhealthy,4,Good,170,Unhealthy,1,Good,166,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Samana,145,Unhealthy for Sensitive Groups,3,Good,145,Unhealthy for Sensitive Groups,1,Good,140,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Jalandhar,150,Unhealthy,3,Good,136,Unhealthy for Sensitive Groups,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Jaranwala,167,Unhealthy,3,Good,148,Unhealthy for Sensitive Groups,1,Good,167,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+China,Jian,146,Unhealthy for Sensitive Groups,3,Good,146,Unhealthy for Sensitive Groups,1,Good,86,Moderate,Temperate,3.0,Baseline
+China,Jinhua,143,Unhealthy for Sensitive Groups,3,Good,143,Unhealthy for Sensitive Groups,1,Good,104,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+India,Revelganj,156,Unhealthy,4,Good,156,Unhealthy,1,Good,156,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Titron,160,Unhealthy,3,Good,130,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Sadat,172,Unhealthy,3,Good,141,Unhealthy for Sensitive Groups,1,Good,172,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Khanna,165,Unhealthy,3,Good,165,Unhealthy,1,Good,162,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Mathura,171,Unhealthy,4,Good,168,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Chandausi,174,Unhealthy,4,Good,174,Unhealthy,1,Good,159,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Behat,176,Unhealthy,3,Good,176,Unhealthy,1,Good,107,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+India,Madhubani,172,Unhealthy,3,Good,121,Unhealthy for Sensitive Groups,1,Good,172,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Manihari,188,Unhealthy,3,Good,153,Unhealthy,1,Good,188,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Khagaria,193,Unhealthy,4,Good,172,Unhealthy,1,Good,193,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Durgapur,128,Unhealthy for Sensitive Groups,3,Good,85,Moderate,1,Good,128,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Madhupur,103,Unhealthy for Sensitive Groups,3,Good,93,Moderate,1,Good,103,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Gopalganj,173,Unhealthy,4,Good,154,Unhealthy,1,Good,173,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Haicheng,134,Unhealthy for Sensitive Groups,3,Good,134,Unhealthy for Sensitive Groups,1,Good,77,Moderate,Temperate,3.0,Baseline
+Nepal,Rajbiraj,146,Unhealthy for Sensitive Groups,3,Good,72,Moderate,1,Good,146,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+India,Asandh,147,Unhealthy for Sensitive Groups,3,Good,136,Unhealthy for Sensitive Groups,1,Good,147,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Charthawal,159,Unhealthy,3,Good,122,Unhealthy for Sensitive Groups,1,Good,159,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Chuhar Kana,175,Unhealthy,3,Good,175,Unhealthy,1,Good,161,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Bakewar,172,Unhealthy,4,Good,172,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Pipraich,274,Very Unhealthy,4,Good,168,Unhealthy,1,Good,274,Very Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Kalaswala,221,Very Unhealthy,3,Good,183,Unhealthy,1,Good,221,Very Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Swabi,197,Unhealthy,3,Good,197,Unhealthy,1,Good,130,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Baheri,162,Unhealthy,3,Good,162,Unhealthy,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Baruni,168,Unhealthy,5,Good,168,Unhealthy,1,Good,153,Unhealthy,Tropical,5.0,Positive Trapping Occurrence
+India,Anupshahr,177,Unhealthy,4,Good,173,Unhealthy,1,Good,177,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Gangoh,166,Unhealthy,3,Good,166,Unhealthy,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Ganzhou,128,Unhealthy for Sensitive Groups,3,Good,128,Unhealthy for Sensitive Groups,1,Good,77,Moderate,Temperate,3.0,Baseline
+India,Shahi,167,Unhealthy,4,Good,167,Unhealthy,1,Good,164,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Sarai Mir,154,Unhealthy,3,Good,154,Unhealthy,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Quzhou,131,Unhealthy for Sensitive Groups,3,Good,131,Unhealthy for Sensitive Groups,1,Good,81,Moderate,Temperate,3.0,Baseline
+India,Raja Sansi,154,Unhealthy,3,Good,154,Unhealthy,1,Good,147,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+China,Fengcheng,101,Unhealthy for Sensitive Groups,3,Good,101,Unhealthy for Sensitive Groups,1,Good,92,Moderate,Temperate,3.0,Baseline
+India,Nakur,164,Unhealthy,3,Good,164,Unhealthy,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Sambrial,175,Unhealthy,3,Good,175,Unhealthy,1,Good,153,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Silchar,56,Moderate,3,Good,35,Good,1,Good,56,Moderate,Tropical,3.0,Baseline
+India,Deoband,162,Unhealthy,3,Good,162,Unhealthy,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Bangarmau,180,Unhealthy,3,Good,148,Unhealthy for Sensitive Groups,1,Good,180,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Nepal,Birganj,231,Very Unhealthy,3,Good,147,Unhealthy for Sensitive Groups,1,Good,231,Very Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Yamunanagar,157,Unhealthy,3,Good,134,Unhealthy for Sensitive Groups,1,Good,157,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Bangladesh,Lalmanir Hat,108,Unhealthy for Sensitive Groups,3,Good,90,Moderate,1,Good,108,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Lawar,158,Unhealthy,3,Good,120,Unhealthy for Sensitive Groups,1,Good,158,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Konch,166,Unhealthy,4,Good,162,Unhealthy,1,Good,166,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Rampur,174,Unhealthy,4,Good,174,Unhealthy,1,Good,162,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Hsintien,159,Unhealthy,3,Good,159,Unhealthy,1,Good,118,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+China,Buhe,136,Unhealthy for Sensitive Groups,3,Good,136,Unhealthy for Sensitive Groups,1,Good,94,Moderate,Temperate,3.0,Baseline
+Indonesia,Cisarua,144,Unhealthy for Sensitive Groups,3,Good,144,Unhealthy for Sensitive Groups,1,Good,115,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+China,Tongliao,112,Unhealthy for Sensitive Groups,3,Good,112,Unhealthy for Sensitive Groups,1,Good,99,Moderate,Temperate,3.0,Baseline
+Pakistan,Khanewal,158,Unhealthy,3,Good,156,Unhealthy,1,Good,158,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Buxar,163,Unhealthy,3,Good,128,Unhealthy for Sensitive Groups,1,Good,163,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Orai,168,Unhealthy,4,Good,167,Unhealthy,1,Good,168,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Pabbi,168,Unhealthy,3,Good,168,Unhealthy,1,Good,152,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Padrauna,86,Moderate,3,Good,60,Moderate,1,Good,86,Moderate,Tropical,3.0,Baseline
+Indonesia,Pekalongan,123,Unhealthy for Sensitive Groups,4,Good,123,Unhealthy for Sensitive Groups,1,Good,123,Unhealthy for Sensitive Groups,Tropical,4.0,Baseline
+Indonesia,Babat,159,Unhealthy,3,Good,135,Unhealthy for Sensitive Groups,1,Good,159,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Farrukhabad,193,Unhealthy,3,Good,166,Unhealthy,1,Good,193,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Lubu,200,Unhealthy,3,Good,200,Unhealthy,1,Good,109,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+Pakistan,Lahore,161,Unhealthy,3,Good,129,Unhealthy for Sensitive Groups,1,Good,161,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Viet Nam,Nam Dinh,154,Unhealthy,4,Good,154,Unhealthy,1,Good,145,Unhealthy for Sensitive Groups,Tropical,4.0,Positive Trapping Occurrence
+India,Dalsingh Sarai,172,Unhealthy,5,Good,172,Unhealthy,1,Good,154,Unhealthy,Tropical,5.0,Positive Trapping Occurrence
+Bangladesh,Sarishabari,88,Moderate,3,Good,88,Moderate,1,Good,62,Moderate,Tropical,3.0,Baseline
+India,Shergarh,168,Unhealthy,4,Good,168,Unhealthy,1,Good,165,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Sitapur,188,Unhealthy,4,Good,188,Unhealthy,1,Good,185,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Mushabani,154,Unhealthy,3,Good,118,Unhealthy for Sensitive Groups,1,Good,154,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Malihabad,199,Unhealthy,4,Good,179,Unhealthy,1,Good,199,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Mardan,162,Unhealthy,3,Good,162,Unhealthy,1,Good,154,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Rasra,158,Unhealthy,4,Good,158,Unhealthy,1,Good,150,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Indonesia,Waru,155,Unhealthy,3,Good,117,Unhealthy for Sensitive Groups,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Gorakhpur,296,Very Unhealthy,3,Good,161,Unhealthy,1,Good,296,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Guangyuan,158,Unhealthy,4,Good,157,Unhealthy,1,Good,158,Unhealthy,Temperate,4.0,Positive Trapping Occurrence
+Indonesia,Karawang,124,Unhealthy for Sensitive Groups,3,Good,124,Unhealthy for Sensitive Groups,1,Good,91,Moderate,Tropical,3.0,Baseline
+China,Qixia,132,Unhealthy for Sensitive Groups,3,Good,132,Unhealthy for Sensitive Groups,1,Good,96,Moderate,Temperate,3.0,Baseline
+India,Pilibhit,165,Unhealthy,3,Good,165,Unhealthy,1,Good,156,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Kundarki,185,Unhealthy,4,Good,185,Unhealthy,1,Good,157,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Malaysia,Miri,209,Very Unhealthy,67,Moderate,209,Very Unhealthy,2,Good,157,Unhealthy,Tropical,33.5,Positive Trapping Occurrence
+India,Tijara,177,Unhealthy,4,Good,153,Unhealthy,1,Good,177,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Pulandian,116,Unhealthy for Sensitive Groups,3,Good,116,Unhealthy for Sensitive Groups,1,Good,104,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+India,Fatehabad,169,Unhealthy,4,Good,166,Unhealthy,1,Good,169,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Pasrur,164,Unhealthy,3,Good,147,Unhealthy for Sensitive Groups,1,Good,164,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Patratu,151,Unhealthy,3,Good,70,Moderate,1,Good,151,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Pehowa,163,Unhealthy,3,Good,160,Unhealthy,1,Good,163,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Amroha,176,Unhealthy,3,Good,176,Unhealthy,1,Good,154,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Dhaka,235,Very Unhealthy,3,Good,158,Unhealthy,1,Good,235,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Samastipur,266,Very Unhealthy,3,Good,151,Unhealthy,1,Good,266,Very Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Obra,160,Unhealthy,3,Good,134,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Muhammadabad,164,Unhealthy,4,Good,143,Unhealthy for Sensitive Groups,1,Good,164,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Mohan,169,Unhealthy,4,Good,141,Unhealthy for Sensitive Groups,1,Good,169,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bhabua,168,Unhealthy,3,Good,119,Unhealthy for Sensitive Groups,1,Good,168,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Basti,105,Unhealthy for Sensitive Groups,3,Good,83,Moderate,1,Good,105,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Dhariwal,148,Unhealthy for Sensitive Groups,3,Good,148,Unhealthy for Sensitive Groups,1,Good,115,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+Pakistan,Kamoke,167,Unhealthy,3,Good,167,Unhealthy,1,Good,165,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Nanpara,177,Unhealthy,4,Good,177,Unhealthy,1,Good,177,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Indonesia,Tambun,147,Unhealthy for Sensitive Groups,3,Good,147,Unhealthy for Sensitive Groups,1,Good,128,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Maghar,380,Hazardous,3,Good,148,Unhealthy for Sensitive Groups,1,Good,327,Hazardous,Tropical,3.0,Positive Trapping Occurrence
+India,Bhawanigarh,176,Unhealthy,4,Good,176,Unhealthy,1,Good,166,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Bhera,194,Unhealthy,4,Good,194,Unhealthy,1,Good,173,Unhealthy,Temperate,4.0,Positive Trapping Occurrence
+India,Bidhuna,170,Unhealthy,4,Good,158,Unhealthy,1,Good,170,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Indonesia,Cibitung,152,Unhealthy,3,Good,152,Unhealthy,1,Good,111,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Chawinda,152,Unhealthy,3,Good,139,Unhealthy for Sensitive Groups,1,Good,152,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Barhiya,162,Unhealthy,4,Good,162,Unhealthy,1,Good,154,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bhongaon,166,Unhealthy,4,Good,156,Unhealthy,1,Good,166,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bithur,172,Unhealthy,4,Good,157,Unhealthy,1,Good,172,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Dugda,152,Unhealthy,3,Good,123,Unhealthy for Sensitive Groups,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Anjiang,147,Unhealthy for Sensitive Groups,3,Good,147,Unhealthy for Sensitive Groups,1,Good,93,Moderate,Temperate,3.0,Baseline
+China,Shuangyang,86,Moderate,3,Good,86,Moderate,1,Good,65,Moderate,Temperate,3.0,Baseline
+India,Kairana,156,Unhealthy,3,Good,156,Unhealthy,1,Good,154,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Daurala,160,Unhealthy,3,Good,118,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Dhanbad,128,Unhealthy for Sensitive Groups,3,Good,78,Moderate,1,Good,128,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+China,Zhuanghe,60,Moderate,3,Good,59,Moderate,1,Good,60,Moderate,Temperate,3.0,Baseline
+China,Lingyuan,153,Unhealthy,3,Good,107,Unhealthy for Sensitive Groups,1,Good,153,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Jamshedpur,155,Unhealthy,3,Good,83,Moderate,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Indonesia,Buduran,158,Unhealthy,3,Good,133,Unhealthy for Sensitive Groups,1,Good,158,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Bisauli,155,Unhealthy,3,Good,99,Moderate,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Kailasahar,47,Good,3,Good,31,Good,1,Good,47,Good,Tropical,3.0,Baseline
+India,Gonda,113,Unhealthy for Sensitive Groups,3,Good,90,Moderate,1,Good,113,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Ramkola,172,Unhealthy,4,Good,134,Unhealthy for Sensitive Groups,1,Good,172,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Nenjiang,90,Moderate,3,Good,40,Good,1,Good,90,Moderate,Temperate,3.0,Baseline
+Indonesia,Labuhan,176,Unhealthy,3,Good,176,Unhealthy,1,Good,137,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+India,Laharpur,177,Unhealthy,4,Good,177,Unhealthy,1,Good,174,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Banda,169,Unhealthy,4,Good,169,Unhealthy,1,Good,167,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Sardhana,160,Unhealthy,3,Good,124,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Nurmahal,162,Unhealthy,3,Good,162,Unhealthy,1,Good,158,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Tilhar,156,Unhealthy,3,Good,112,Unhealthy for Sensitive Groups,1,Good,156,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Sikandarpur,186,Unhealthy,5,Good,182,Unhealthy,1,Good,186,Unhealthy,Tropical,5.0,Positive Trapping Occurrence
+Indonesia,Tanggulangin,165,Unhealthy,3,Good,111,Unhealthy for Sensitive Groups,1,Good,165,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Paradwip,132,Unhealthy for Sensitive Groups,3,Good,74,Moderate,1,Good,132,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Dirba,178,Unhealthy,4,Good,178,Unhealthy,1,Good,168,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Nianzishan,79,Moderate,4,Good,41,Good,1,Good,79,Moderate,Temperate,4.0,Baseline
+India,Ambahta,158,Unhealthy,3,Good,134,Unhealthy for Sensitive Groups,1,Good,158,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Hoshiarpur,144,Unhealthy for Sensitive Groups,3,Good,139,Unhealthy for Sensitive Groups,1,Good,144,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+Pakistan,Topi,169,Unhealthy,3,Good,163,Unhealthy,1,Good,169,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+Indonesia,Cikarang,132,Unhealthy for Sensitive Groups,3,Good,132,Unhealthy for Sensitive Groups,1,Good,127,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+Pakistan,Warburton,159,Unhealthy,3,Good,152,Unhealthy,1,Good,159,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+China,Xifeng,91,Moderate,3,Good,91,Moderate,1,Good,72,Moderate,Temperate,3.0,Baseline
+China,Tucheng,167,Unhealthy,3,Good,167,Unhealthy,1,Good,123,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Belsand,132,Unhealthy for Sensitive Groups,3,Good,103,Unhealthy for Sensitive Groups,1,Good,132,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Bijnor,168,Unhealthy,3,Good,168,Unhealthy,1,Good,151,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Renukut,173,Unhealthy,3,Good,108,Unhealthy for Sensitive Groups,1,Good,173,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Mehnagar,180,Unhealthy,3,Good,171,Unhealthy,1,Good,180,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Nihtaur,166,Unhealthy,3,Good,166,Unhealthy,1,Good,140,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+India,Kiratpur,169,Unhealthy,3,Good,169,Unhealthy,1,Good,141,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+China,Taipei,167,Unhealthy,3,Good,167,Unhealthy,1,Good,124,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Dhuburi,80,Moderate,3,Good,69,Moderate,1,Good,80,Moderate,Tropical,3.0,Baseline
+China,Xihe,149,Unhealthy for Sensitive Groups,3,Good,149,Unhealthy for Sensitive Groups,1,Good,88,Moderate,Temperate,3.0,Baseline
+India,Pihani,157,Unhealthy,3,Good,119,Unhealthy for Sensitive Groups,1,Good,157,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Patamundai,133,Unhealthy for Sensitive Groups,3,Good,75,Moderate,1,Good,133,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Seohara,134,Unhealthy for Sensitive Groups,3,Good,95,Moderate,1,Good,134,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Banapur,152,Unhealthy,3,Good,87,Moderate,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Zaida,198,Unhealthy,3,Good,198,Unhealthy,1,Good,135,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+India,Digapahandi,153,Unhealthy,3,Good,85,Moderate,1,Good,153,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Asansol,124,Unhealthy for Sensitive Groups,3,Good,124,Unhealthy for Sensitive Groups,1,Good,122,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Shahganj,181,Unhealthy,3,Good,155,Unhealthy,1,Good,181,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Teghra,159,Unhealthy,4,Good,127,Unhealthy for Sensitive Groups,1,Good,159,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Kanpur,173,Unhealthy,4,Good,161,Unhealthy,1,Good,173,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Etawah,171,Unhealthy,4,Good,171,Unhealthy,1,Good,170,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Lanxi,145,Unhealthy for Sensitive Groups,3,Good,145,Unhealthy for Sensitive Groups,1,Good,103,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+Bangladesh,Chhagalnaiya,58,Moderate,3,Good,37,Good,1,Good,58,Moderate,Tropical,3.0,Baseline
+China,Linhai,161,Unhealthy,3,Good,161,Unhealthy,1,Good,116,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+China,Anda,116,Unhealthy for Sensitive Groups,3,Good,116,Unhealthy for Sensitive Groups,1,Good,103,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+Viet Nam,Thanh Hoa,124,Unhealthy for Sensitive Groups,3,Good,124,Unhealthy for Sensitive Groups,1,Good,113,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Ikauna,183,Unhealthy,4,Good,163,Unhealthy,1,Good,183,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Un,160,Unhealthy,3,Good,126,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Dinghai,139,Unhealthy for Sensitive Groups,3,Good,135,Unhealthy for Sensitive Groups,1,Good,139,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+China,Yingko,141,Unhealthy for Sensitive Groups,3,Good,141,Unhealthy for Sensitive Groups,1,Good,114,Unhealthy for Sensitive Groups,Temperate,3.0,Baseline
+India,Baldeo,172,Unhealthy,4,Good,171,Unhealthy,1,Good,172,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bharthana,170,Unhealthy,4,Good,169,Unhealthy,1,Good,170,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Ludhiana,166,Unhealthy,3,Good,166,Unhealthy,1,Good,162,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Talgram,167,Unhealthy,4,Good,153,Unhealthy,1,Good,167,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Pahasu,164,Unhealthy,4,Good,160,Unhealthy,1,Good,164,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Punahana,176,Unhealthy,4,Good,173,Unhealthy,1,Good,176,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Indonesia,Plered,116,Unhealthy for Sensitive Groups,3,Good,116,Unhealthy for Sensitive Groups,1,Good,112,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Daboh,166,Unhealthy,4,Good,159,Unhealthy,1,Good,166,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Sillanwali,177,Unhealthy,3,Good,177,Unhealthy,1,Good,167,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Siyana,160,Unhealthy,3,Good,127,Unhealthy for Sensitive Groups,1,Good,160,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Satrikh,157,Unhealthy,3,Good,120,Unhealthy for Sensitive Groups,1,Good,157,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Shahpur,155,Unhealthy,3,Good,118,Unhealthy for Sensitive Groups,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Kemri,170,Unhealthy,4,Good,170,Unhealthy,1,Good,161,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+China,Lishu,93,Moderate,3,Good,93,Moderate,1,Good,65,Moderate,Temperate,3.0,Baseline
+Indonesia,Cikampek,116,Unhealthy for Sensitive Groups,3,Good,116,Unhealthy for Sensitive Groups,1,Good,93,Moderate,Tropical,3.0,Baseline
+Nepal,Janakpur,163,Unhealthy,3,Good,114,Unhealthy for Sensitive Groups,1,Good,163,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Jamtara,107,Unhealthy for Sensitive Groups,3,Good,103,Unhealthy for Sensitive Groups,1,Good,107,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Maham,184,Unhealthy,4,Good,184,Unhealthy,1,Good,172,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Milak,151,Unhealthy,3,Good,96,Moderate,1,Good,151,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Bihar,178,Unhealthy,4,Good,156,Unhealthy,1,Good,178,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Bansi,152,Unhealthy,3,Good,152,Unhealthy,1,Good,146,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Dunyapur,168,Unhealthy,3,Good,148,Unhealthy for Sensitive Groups,1,Good,168,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Ambah,169,Unhealthy,4,Good,161,Unhealthy,1,Good,169,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+Pakistan,Jhawarian,191,Unhealthy,4,Good,191,Unhealthy,1,Good,172,Unhealthy,Temperate,4.0,Positive Trapping Occurrence
+Viet Nam,Yen Bai,158,Unhealthy,4,Good,158,Unhealthy,1,Good,100,Unhealthy for Sensitive Groups,Tropical,4.0,Positive Trapping Occurrence
+India,Jhalu,166,Unhealthy,3,Good,166,Unhealthy,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Nawada,155,Unhealthy,3,Good,140,Unhealthy for Sensitive Groups,1,Good,155,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Bangladesh,Ramgarh,47,Good,3,Good,33,Good,1,Good,47,Good,Tropical,3.0,Baseline
+Pakistan,Daska,155,Unhealthy,3,Good,132,Unhealthy for Sensitive Groups,1,Good,155,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+China,Wencheng,88,Moderate,3,Good,88,Moderate,1,Good,81,Moderate,Temperate,3.0,Baseline
+India,Daudnagar,150,Unhealthy,3,Good,139,Unhealthy for Sensitive Groups,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Fatehpur Sikri,171,Unhealthy,4,Good,154,Unhealthy,1,Good,171,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Nimaparha,153,Unhealthy,3,Good,68,Moderate,1,Good,153,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Pakistan,Raja Jang,163,Unhealthy,3,Good,163,Unhealthy,1,Good,161,Unhealthy,Temperate,3.0,Positive Trapping Occurrence
+India,Tosham,171,Unhealthy,3,Good,162,Unhealthy,1,Good,171,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Ladwa,152,Unhealthy,3,Good,151,Unhealthy,1,Good,152,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Indonesia,Krian,161,Unhealthy,3,Good,137,Unhealthy for Sensitive Groups,1,Good,161,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+China,Yingzhong,131,Unhealthy for Sensitive Groups,3,Good,131,Unhealthy for Sensitive Groups,1,Good,90,Moderate,Temperate,3.0,Baseline
+India,Sagauli,253,Very Unhealthy,4,Good,166,Unhealthy,1,Good,253,Very Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Firozabad,169,Unhealthy,4,Good,164,Unhealthy,1,Good,169,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Dumra,107,Unhealthy for Sensitive Groups,3,Good,83,Moderate,1,Good,107,Unhealthy for Sensitive Groups,Tropical,3.0,Baseline
+India,Amethi,167,Unhealthy,4,Good,167,Unhealthy,1,Good,160,Unhealthy,Tropical,4.0,Positive Trapping Occurrence
+India,Barka Kana,153,Unhealthy,3,Good,103,Unhealthy for Sensitive Groups,1,Good,153,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+Indonesia,Mojokerto,150,Unhealthy,3,Good,91,Moderate,1,Good,150,Unhealthy,Tropical,3.0,Positive Trapping Occurrence
+India,Jhanjharpur,102,Unhealthy for Sensitive Groups,3,Good,102,Unhealthy for Sensitive Groups,1,Good,70,Moderate,Tropical,3.0,Baseline
+India,Ajnala,157,Unhealthy,3,Good,157,Unhealthy,1,Good,148,Unhealthy for Sensitive Groups,Tropical,3.0,Positive Trapping Occurrence
+China,Shiyan,151,Unhealthy,3,Good,151,Unhealthy,1,Good,100,Unhealthy for Sensitive Groups,Temperate,3.0,Positive Trapping Occurrence
+China,Shaoguan,160,Unhealthy,3,Good,160,Unhealthy,1,Good,79,Moderate,Temperate,3.0,Positive Trapping Occurrence
